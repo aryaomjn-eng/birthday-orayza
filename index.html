@@ -1,0 +1,514 @@
+https://i.imgur.com/FSVf258.jpg
+https://i.imgur.com/97wfjn3.jpg
+https://i.imgur.com/oLdIaLZ.jpg
+https://i.imgur.com/i0aMxHL.jpg
+https://i.imgur.com/Q5CFXR9.jpg
+https://i.imgur.com/hvNqe8O.jpg
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Orayza!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .intro-section {
+            background: white;
+            border-radius: 20px;
+            padding: 50px 40px;
+            margin: 30px 0;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .title {
+            text-align: center;
+            color: #764ba2;
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+
+        .story-text {
+            font-size: 1.2em;
+            line-height: 1.8;
+            color: #444;
+            margin: 20px 0;
+            text-align: justify;
+        }
+
+        .highlight {
+            color: #764ba2;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .quote-box {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            border-left: 5px solid #ff6b6b;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 10px;
+            font-style: italic;
+            font-size: 1.3em;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .photo-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            animation: slideUp 0.8s ease-in-out;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .photo-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .photo-caption {
+            padding: 20px;
+            text-align: center;
+            font-size: 1.1em;
+            color: #555;
+            background: #f8f9fa;
+        }
+
+        .reveal-section {
+            background: white;
+            border-radius: 20px;
+            padding: 60px 40px;
+            margin: 50px 0;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .reveal-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 20px 50px;
+            font-size: 1.5em;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(118, 75, 162, 0.4);
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+
+        .reveal-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(118, 75, 162, 0.6);
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .birthday-finale {
+            text-align: center;
+            animation: bounceIn 1s ease-in-out;
+        }
+
+        @keyframes bounceIn {
+            0% { transform: scale(0); opacity: 0; }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .birthday-image {
+            max-width: 500px;
+            width: 90%;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+            margin: 30px auto;
+            display: block;
+            border: 5px solid #ffd700;
+        }
+
+        .birthday-title {
+            font-size: 4em;
+            color: #ff1493;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+            margin: 30px 0;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background: #ff1493;
+            position: absolute;
+            animation: confetti-fall 3s linear infinite;
+        }
+
+        @keyframes confetti-fall {
+            to { transform: translateY(100vh) rotate(360deg); }
+        }
+
+        .heart {
+            color: #ff1493;
+            font-size: 2em;
+            display: inline-block;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            25% { transform: scale(1.2); }
+            50% { transform: scale(1); }
+        }
+
+        .final-message {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin: 30px 0;
+            font-size: 1.4em;
+            line-height: 1.8;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .signature {
+            text-align: right;
+            font-style: italic;
+            margin-top: 30px;
+            font-size: 1.3em;
+            color: #764ba2;
+        }
+
+        .balloons {
+            font-size: 3em;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            .title { font-size: 2em; }
+            .subtitle { font-size: 1.2em; }
+            .story-text { font-size: 1.1em; }
+            .birthday-title { font-size: 2.5em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="intro-section">
+            <h1 class="title">✨ A Tribute to an Extraordinary Woman ✨</h1>
+            <p class="subtitle">Celebrating Orayza - The Heart of Our Family</p>
+            
+            <p class="story-text">
+                In a world that often celebrates the loudest voices, there exists a quiet strength that moves mountains. 
+                This is the story of <span class="highlight">Orayza</span> – lovingly called <span class="highlight">Aiza</span> 
+                by those who know her best. To her husband Ananda, she's simply <span class="highlight">"Babe"</span> – 
+                the love of his life. To Lionel (6) and little Luan (2), she's <span class="highlight">"Mummy"</span> – 
+                their whole world wrapped in a warm embrace.
+            </p>
+
+            <div class="quote-box">
+                "A mother's love knows no boundaries, and a nurse's heart knows no limits. 
+                Orayza embodies both with grace and endless devotion."
+            </div>
+
+            <p class="story-text">
+                As a dedicated homecare nurse, Aiza brings healing and comfort directly into people's homes, 
+                caring for bedrest patients with compassion and expertise. She's there in their most vulnerable moments, 
+                providing not just medical care but hope and dignity. And her most heroic role? She's become the 
+                <span class="highlight">sole breadwinner</span> of her family, carrying the weight of responsibility 
+                on her shoulders with unwavering strength.
+            </p>
+
+            <p class="story-text">
+                When Ananda made the selfless decision to leave work and become a full-time father to their boys, 
+                it was Aiza who stepped up without hesitation. She works long, exhausting hours – yet somehow, 
+                <span class="highlight">she still finds the energy</span> to play with Lionel and Luan when she comes home. 
+                The sound of their laughter is the fuel that keeps her going.
+            </p>
+
+            <p class="story-text">
+                Before the sun rises, while the world still sleeps, Aiza is already awake – preparing Lionel for school, 
+                packing his lunch with love, making sure he has everything he needs for his day. Then, without missing a beat, 
+                she travels to her patients' homes, ready to care for those who depend on her gentle touch and expertise.
+            </p>
+
+            <div class="quote-box">
+                "She has sacrificed her own desires to fulfill her family's happiness, 
+                and in doing so, has become the richest person in love."
+            </div>
+
+            <p class="story-text">
+                Life may be tough. The days may be long. The challenges may seem endless. But when Aiza sees 
+                <span class="highlight">her boys' smiles</span>, when she hears their giggles, when they run into her arms – 
+                she becomes <span class="highlight">the happiest person in the world</span>.
+            </p>
+
+            <p class="story-text">
+                Because that's what true love looks like. It looks like tired eyes that still sparkle with joy. 
+                It looks like hands that heal strangers by day and comfort her babies by night. 
+                It looks like sacrifice that never complains, strength that never boasts, and love that never fails.
+            </p>
+        </div>
+
+        <div class="intro-section">
+            <h2 style="text-align: center; color: #764ba2; font-size: 2.5em; margin-bottom: 30px;">
+                📸 Beautiful Moments, Precious Memories
+            </h2>
+            
+            <div class="photo-gallery">
+                <div class="photo-card" style="animation-delay: 0.1s;">
+                    <img src="https://i.imgur.com/F5Vf258.jpg" alt="Aiza with Luan">
+                    <div class="photo-caption">
+                        <span class="heart">❤️</span><br>
+                        Sweet moments with her youngest prince
+                    </div>
+                </div>
+
+                <div class="photo-card" style="animation-delay: 0.2s;">
+                    <img src="https://i.imgur.com/97wijn3J.jpg" alt="Aiza at the beach">
+                    <div class="photo-caption">
+                        <span class="heart">❤️</span><br>
+                        Aiza enjoying a rare moment of peace by the water
+                    </div>
+                </div>
+
+                <div class="photo-card" style="animation-delay: 0.3s;">
+                    <img src="https://i.imgur.com/oLdIaLZ.jpg" alt="Family relaxing">
+                    <div class="photo-caption">
+                        <span class="heart">❤️</span><br>
+                        Cherished moments at home with her boys
+                    </div>
+                </div>
+
+                <div class="photo-card" style="animation-delay: 0.4s;">
+                    <img src="https://i.imgur.com/i0aMxHL.jpg" alt="Family in yellow">
+                    <div class="photo-caption">
+                        <span class="heart">❤️</span><br>
+                        The perfect family in their sunshine yellow
+                    </div>
+                </div>
+
+                <div class="photo-card" style="animation-delay: 0.5s;">
+                    <img src="https://i.imgur.com/3kLUjuJ.jpg" alt="Family with Supergirl">
+                    <div class="photo-caption">
+                        <span class="heart">❤️</span><br>
+                        The real superhero in this family - Aiza!
+                    </div>
+                </div>
+
+                <div class="photo-card" style="animation-delay: 0.6s;">
+                    <img src="https://i.imgur.com/hvNqe8O.jpg" alt="Luan's birthday">
+                    <div class="photo-caption">
+                        <span class="heart">❤️</span><br>
+                        Celebrating little Luan turning 2!
+                    </div>
+                </div>
+
+                <div class="photo-card" style="animation-delay: 0.7s;">
+                    <img src="https://i.imgur.com/Q5CFXR9.jpg" alt="Minecraft birthday">
+                    <div class="photo-caption">
+                        <span class="heart">❤️</span><br>
+                        Making magical memories for Lionel's special day
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="reveal-section">
+            <h2 style="color: #764ba2; font-size: 2.5em; margin-bottom: 30px;">
+                🎁 And now, for the moment we've all been waiting for... 🎁
+            </h2>
+            <p style="font-size: 1.3em; color: #555; margin: 30px 0;">
+                Today is not just any day. Today is the day we celebrate YOU, Mummy Aiza!
+            </p>
+            <button class="reveal-button" onclick="revealBirthday()">
+                🎉 Click to Celebrate! 🎉
+            </button>
+        </div>
+
+        <div id="birthdaySection" class="hidden">
+            <div class="intro-section birthday-finale">
+                <div class="balloons">🎈🎊🎉🎂🎁🎈🎊</div>
+                <h1 class="birthday-title">HAPPY BIRTHDAY MUMMY AIZA!</h1>
+                <div class="balloons">🎈🎊🎉🎂🎁🎈🎊</div>
+                
+                <img src="https://i.imgur.com/97wijn3J.jpg" 
+                     alt="Happy Birthday Aiza" 
+                     class="birthday-image">
+
+                <div class="final-message">
+                    <p><span class="heart">💖</span></p>
+                    <p>
+                        Dear Aiza, our beautiful Babe, our incredible Mummy,
+                    </p>
+                    <p style="margin-top: 20px;">
+                        Today we celebrate YOU – not just for being born, but for being the miracle 
+                        that holds our family together. You are our nurse, our provider, our protector, 
+                        our playmate, and our everything.
+                    </p>
+                    <p style="margin-top: 20px;">
+                        You sacrifice your sleep so we can dream. You work tirelessly so we can live comfortably. 
+                        You give endlessly so we can receive abundantly. And through it all, you do it with 
+                        a smile that lights up our world.
+                    </p>
+                    <p style="margin-top: 20px;">
+                        Lionel looks up to you as his hero. Luan's face brightens when you walk through the door. 
+                        And Ananda? He feels incredibly blessed every day to have a partner like you.
+                    </p>
+                    <p style="margin-top: 20px;">
+                        Today, we want YOU to feel as special as you make us feel every single day. 
+                        May this year bring you joy, rest, laughter, and all the love you so freely give to others.
+                    </p>
+                    <p style="margin-top: 30px; font-size: 1.3em;">
+                        <strong>We love you more than words can express! ❤️</strong>
+                    </p>
+                    <p class="signature">
+                        With all our love,<br>
+                        Ananda, Lionel & Luan<br>
+                        <span class="heart">💕</span><span class="heart">💕</span><span class="heart">💕</span>
+                    </p>
+                </div>
+
+                <div class="balloons" style="margin-top: 40px;">
+                    🎵 🎶 🎵 🎶 🎵 🎶 🎵
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function revealBirthday() {
+            document.getElementById('birthdaySection').classList.remove('hidden');
+            document.querySelector('.reveal-section').style.display = 'none';
+            
+            setTimeout(() => {
+                document.getElementById('birthdaySection').scrollIntoView({ 
+                    behavior: 'smooth' 
+                });
+            }, 100);
+
+            createConfetti();
+            playBirthdaySong();
+        }
+
+        function createConfetti() {
+            const colors = ['#ff1493', '#ffd700', '#ff69b4', '#87ceeb', '#98fb98'];
+            for (let i = 0; i < 100; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = Math.random() * 100 + '%';
+                    confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.animationDelay = Math.random() * 2 + 's';
+                    confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => confetti.remove(), 5000);
+                }, i * 30);
+            }
+        }
+
+        function playBirthdaySong() {
+            const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+            
+            const notes = {
+                'C': 261.63, 'D': 293.66, 'E': 329.63, 'F': 349.23,
+                'G': 392.00, 'A': 440.00, 'B': 493.88, 'C2': 523.25
+            };
+            
+            const melody = [
+                { note: 'G', duration: 0.3 },
+                { note: 'G', duration: 0.2 },
+                { note: 'A', duration: 0.5 },
+                { note: 'G', duration: 0.5 },
+                { note: 'C2', duration: 0.5 },
+                { note: 'B', duration: 1 },
+                { note: 'G', duration: 0.3 },
+                { note: 'G', duration: 0.2 },
+                { note: 'A', duration: 0.5 },
+                { note: 'G', duration: 0.5 },
+                { note: 'D', duration: 0.5 },
+                { note: 'C2', duration: 1 }
+            ];
+            
+            let currentTime = audioContext.currentTime;
+            
+            melody.forEach(({ note, duration }) => {
+                const oscillator = audioContext.createOscillator();
+                const gainNode = audioContext.createGain();
+                
+                oscillator.connect(gainNode);
+                gainNode.connect(audioContext.destination);
+                
+                oscillator.frequency.value = notes[note];
+                oscillator.type = 'sine';
+                
+                gainNode.gain.setValueAtTime(0.3, currentTime);
+                gainNode.gain.exponentialRampToValueAtTime(0.01, currentTime + duration);
+                
+                oscillator.start(currentTime);
+                oscillator.stop(currentTime + duration);
+                
+                currentTime += duration;
+            });
+        }
+    </script>
+</body>
+</html>
